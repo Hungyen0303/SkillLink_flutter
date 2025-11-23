@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Freelancer Marketplace Home</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#4A90E2",
+            "secondary": "#50E3C2",
+            "background-light": "#F9FAFB",
+            "background-dark": "#101c22",
+            "neutral-light": "#F2F2F2",
+            "neutral-dark": "#1a2a33",
+            "card-light": "#FFFFFF",
+            "card-dark": "#1a2a33"
+          },
+          fontFamily: {
+            "display": ["Inter", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.75rem",
+            "lg": "1rem",
+            "xl": "1.5rem",
+            "2xl": "2rem"
+          },
+          boxShadow: {
+            'card': '0px 4px 15px rgba(0, 0, 0, 0.05)',
+            'card-dark': '0px 4px 15px rgba(0, 0, 0, 0.2)',
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+        min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-neutral-800 dark:text-neutral-200">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<header class="sticky top-0 z-10 flex h-20 items-center justify-between bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm px-6">
+<div class="flex items-center gap-3">
+<div class="relative w-10 h-10">
+<img alt="Profile picture" class="rounded-full w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAnzeZ_--lyTkoXEw8XFwlyMVMsTNR4LSW5zhI7MWPM5K6mRQCZLXWes0nqTcNLdTPG0pZEie_5MIlr2dszGngdAT8qpohZ8VIMySF5evA3qhhQs8XFWJIK8ZdiXLUN5DYtp_stHTnYJmkalmJmjmAv5kXTOrJ89Hyer7H5A34lmkueBlFaVdY9JO7PWSGKCMYvSkyzjqjYH9n84ROA-dwQ3rliOGx5GPV7M2GRKdYXjbzCm0EGtoYJyhiUJXnB4bRoOAVz34IDIys"/>
+<span class="absolute bottom-0 right-0 block h-2.5 w-2.5 rounded-full bg-green-500 border-2 border-white dark:border-background-dark"></span>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<button class="relative rounded-full p-2 text-neutral-500 dark:text-neutral-400 hover:text-primary dark:hover:text-secondary">
+<span class="material-symbols-outlined">search</span>
+</button>
+<button class="relative rounded-full p-2 text-neutral-500 dark:text-neutral-400 hover:text-primary dark:hover:text-secondary">
+<span class="material-symbols-outlined">notifications</span>
+<span class="absolute top-1 right-1 block h-2 w-2 rounded-full bg-primary"></span>
+</button>
+</div>
+</header>
+<main class="flex-1 px-6 py-4">
+<section class="mb-8">
+<h2 class="text-xl font-bold tracking-tight mb-4">🔥 Popular Freelancers</h2>
+<div class="flex space-x-4 overflow-x-auto pb-4 -mx-6 px-6">
+<div class="flex-shrink-0 w-40 bg-card-light dark:bg-card-dark rounded-xl shadow-card dark:shadow-card-dark p-4 flex flex-col items-center text-center">
+<img alt="Freelancer 1" class="w-20 h-20 rounded-full object-cover mb-3" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQ63ET8UsqPT2ufJWtDbo6OWh8KC9ZHUlKXCWSOEe30_DLMrT9YEa2nssvJoUx0NSNMqYpbCRhBlANFVd0ChrM8fttvPjw647HelVIw6loAWHQ0J46eBxRJ63345ldvc1FRYBlMgfhJAIQyc-y-XnnIWldLESXJDCp_4TOa7UYT1DuxuGac2wshNLlZGNW-xwwIH_QvFmUuKrtstYlgI_028wyZ7ZYqvRiPq4blBPRPZryninB5CJsEi3TUlkHIrRzs2NGJh8FNwo"/>
+<h3 class="font-semibold text-sm">Elena Petrova</h3>
+<p class="text-xs text-neutral-500 dark:text-neutral-400 mb-2">UI/UX Designer</p>
+<div class="flex items-center text-xs">
+<span class="material-symbols-outlined text-yellow-500" style="font-size: 16px;">star</span>
+<span class="font-semibold ml-1">4.9</span>
+<span class="text-neutral-400 ml-1">(120)</span>
+</div>
+</div>
+<div class="flex-shrink-0 w-40 bg-card-light dark:bg-card-dark rounded-xl shadow-card dark:shadow-card-dark p-4 flex flex-col items-center text-center">
+<img alt="Freelancer 2" class="w-20 h-20 rounded-full object-cover mb-3" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBl4VDwQS7dXFu0G2Y4S0PAN15W6bWgoXn0hlJQyPqMCdJoN_x7Ro4_tsV-XKERkRwJKfxYHa5OLQLcPKE9eXny6NIFcMewQtfd5XTb-68DUu1EQ9Drbz6sYpKNcVeVIJYfrLqsHIVNUWFbAhjG_Dd1GYADeKOW-jcA2vNsUoK8Wf_JaZst0-wFfrckuMp-BKHv_MEnN0uHALWW-0NlxyeROIFFSmZlT_jkYhVbLE_Ma_43f-5cso3UqhX6SHJY65l045lxZSpCaaE"/>
+<h3 class="font-semibold text-sm">Johnathan Lee</h3>
+<p class="text-xs text-neutral-500 dark:text-neutral-400 mb-2">DevOps Engineer</p>
+<div class="flex items-center text-xs">
+<span class="material-symbols-outlined text-yellow-500" style="font-size: 16px;">star</span>
+<span class="font-semibold ml-1">5.0</span>
+<span class="text-neutral-400 ml-1">(88)</span>
+</div>
+</div>
+<div class="flex-shrink-0 w-40 bg-card-light dark:bg-card-dark rounded-xl shadow-card dark:shadow-card-dark p-4 flex flex-col items-center text-center">
+<img alt="Freelancer 3" class="w-20 h-20 rounded-full object-cover mb-3" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUIAr3n3J9zKd3JVUwXOvU6IaYYZDTJkafBqFUFjiYpZqYNZEtCGl1DVUgAiPImtakREqcoDpOKMqlLXbVkscZwSVQ2oEnXcDZVQ07_yvB9zY3-I8CKqDPFekumwjqqpyTlhDUosaTBb8Pw4o27dMjzDR4COlDFDugY2dqgo0xxyWWJItYIlHEZbqQJGbEZOUsBXPs0v6HkUpNNu0pxOSDexxIMCRJ9vFbN03Gnm1Pp3lqzHM0ntUWBxRMemlcYy9Jqr3-vJ34nG8"/>
+<h3 class="font-semibold text-sm">Maria Garcia</h3>
+<p class="text-xs text-neutral-500 dark:text-neutral-400 mb-2">Content Writer</p>
+<div class="flex items-center text-xs">
+<span class="material-symbols-outlined text-yellow-500" style="font-size: 16px;">star</span>
+<span class="font-semibold ml-1">4.8</span>
+<span class="text-neutral-400 ml-1">(215)</span>
+</div>
+</div>
+<div class="flex-shrink-0 w-40 bg-card-light dark:bg-card-dark rounded-xl shadow-card dark:shadow-card-dark p-4 flex flex-col items-center text-center">
+<img alt="Freelancer 4" class="w-20 h-20 rounded-full object-cover mb-3" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAd22Kwygj06aEPSeF6YyEL4IP0RvLQ8egkrXUVNzni2Jotptcfs0IJtMNS2oDxMM9K7oT3CbnM9-8QLLdQD09hMIbqRqFcsSNfix1Q2KHyM3nSmkydqwETDtqYh0OlXsLt_bLDfLxUX0pwg3r_lkQ-wTclUHYwKunWZ5w5qEgiY9JWVOQ0chKD1jhfLmzKzDgI-EiNcS8jxiMef7dDDi8vz-bpzD_kzzRPguDJlBIsNkKtfyHO2hb8DnMwakIdoDmQemlZuOePh9Y"/>
+<h3 class="font-semibold text-sm">David Chen</h3>
+<p class="text-xs text-neutral-500 dark:text-neutral-400 mb-2">Mobile App Dev</p>
+<div class="flex items-center text-xs">
+<span class="material-symbols-outlined text-yellow-500" style="font-size: 16px;">star</span>
+<span class="font-semibold ml-1">4.9</span>
+<span class="text-neutral-400 ml-1">(150)</span>
+</div>
+</div>
+</div>
+</section>
+<section class="mb-8">
+<h2 class="text-xl font-bold tracking-tight mb-4">📰 News &amp; Insights</h2>
+<div class="grid grid-cols-2 gap-4">
+<div class="bg-card-light dark:bg-card-dark rounded-xl shadow-card dark:shadow-card-dark p-4">
+<img alt="Article thumbnail" class="w-full h-24 object-cover rounded-lg mb-3" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCLesyhqSWqJVeoXnGhjC9YSI3BzWTpW0wMxaT6DXqC61k791RsNwVJr0zc4tCODaBRFxlxV6cyU1whiMSvEXOyekgOpjatCSRSKSo3i31fcSoADQCL2lb6GSvQP0scfFsdRlQhKVL9kAl_e-QTjBZM8OH9yDzPK-qVaPZHT13gPQ303asM0DDzNwlQoyoAlD5kZrDODZ1gOHkuP0kpmcE_K-_k_LdX2opMeF8KF4WPUa-7Px04nNawS72BibRZ5o1IixujSek-v3U"/>
+<h3 class="font-semibold text-sm leading-tight">The Future of Remote Work in 2024</h3>
+</div>
+<div class="bg-card-light dark:bg-card-dark rounded-xl shadow-card dark:shadow-card-dark p-4">
+<img alt="Article thumbnail" class="w-full h-24 object-cover rounded-lg mb-3" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQCDv0lsIQglx1KBLTglCJWfo7XwAoYXzPXswZY8z7OAD5ygcazKUh58BaC03xKi4kBjiaAiFOJAzwPrn_NjZZgaKRUFPyzrt7yCo18QTdsEpchvk_CxWPnOXqbrm083ae_KbGkhqXzbN7liP1hTHlXMAgZ9yxPAsJ6udOAcL0KiqLAQ6jcYc9fL7EkLAY4ZJWMjx69esORoCMOgRzbKOgNdfNSX0b6YYdvww5JFOIdiZT-PwRoYD7toBot26I1yzU898osc_Oink"/>
+<h3 class="font-semibold text-sm leading-tight">Top 5 In-Demand Skills for Freelancers</h3>
+</div>
+</div>
+</section>
+<section>
+<h2 class="text-xl font-bold tracking-tight mb-4">👀 Recently Viewed</h2>
+<div class="space-y-4">
+<div class="bg-card-light dark:bg-card-dark rounded-xl shadow-card dark:shadow-card-dark p-4 flex items-center gap-4">
+<img alt="Project thumbnail" class="w-16 h-16 rounded-lg object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBKqecIwTG8ImOWHilhP0i1tZZgpBX2UiXIFR_Rjr_4iQz8IMnqEATPlLcgZEdKzwb9VJjfGm-RVER8XQXrVhoMeV1KIUxqAmKWmYwo9WVPNtpclrlGw82nhbHe3CQ60Qmu9eX7SzBqI1_JUzVbDR4-GxbiAPwZRS4Zl0MH0JIhmmyTJ9JCd6_D3Lk0guy14D-b6qYYTQySkQVawHTo-qycUKrEE89O21jdiBvsud8blOdfoKXO8InqqjnWv9EH6M4gKFwxOU5kTdA"/>
+<div class="flex-1">
+<h3 class="font-semibold">Corporate Website Redesign</h3>
+<p class="text-sm text-neutral-500 dark:text-neutral-400">Fixed Price: $2,500</p>
+</div>
+<span class="material-symbols-outlined text-neutral-400 dark:text-neutral-500">chevron_right</span>
+</div>
+<div class="bg-card-light dark:bg-card-dark rounded-xl shadow-card dark:shadow-card-dark p-4 flex items-center gap-4">
+<img alt="Freelancer profile" class="w-16 h-16 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCaPCUGgQHXevNoOBjSAgTZPpqZzBa56Axnvpsl5azGj-2Ksfz3EWVklD_kYOQ65gt38HoKuSKi0dt4SDlNbhgd86RTmHGZBQspDfpgCZrL7-l-UN2DBmlKqhZ6tMgAuB5Z5j8Ctso5tSYTsi_tiXojjsxKcov_d0lUlyWtoZvVDk3CKDwsJ2OzEYf977EEJdnyQ5oL-2psyRtlPZ7VtJRiHObmqKsDmnvAO2VbLpVJHnKFebt5W1pCG8NGDC90pppC9qRr1HXGBuU"/>
+<div class="flex-1">
+<h3 class="font-semibold">Johnathan Lee</h3>
+<p class="text-sm text-neutral-500 dark:text-neutral-400">DevOps Engineer</p>
+</div>
+<span class="material-symbols-outlined text-neutral-400 dark:text-neutral-500">chevron_right</span>
+</div>
+</div>
+</section>
+</main>
+</div>
+
+</body></html>

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Chat List</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#4A90E2",
+            "secondary": "#50E3C2",
+            "background-light": "#F7F8FA",
+            "background-dark": "#101c22",
+            "neutral-light": "#FFFFFF",
+            "neutral-dark": "#1a2a33",
+            "text-light": "#111827",
+            "text-dark": "#F2F2F2",
+            "text-muted-light": "#6B7280",
+            "text-muted-dark": "#9CA3AF"
+          },
+          fontFamily: {
+            "display": ["Inter", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.75rem",
+            "lg": "1rem",
+            "xl": "1.5rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    .bg-gradient-primary {
+      background-image: linear-gradient(to right, #4A90E2, #50E3C2);
+    }
+    body {
+      min-height: 100dvh;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-text-light dark:text-text-dark">
+<div class="relative flex h-auto min-h-screen w-full flex-col @container/design-root overflow-x-hidden">
+<header class="sticky top-0 z-10 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm p-4">
+<div class="flex items-center justify-between">
+<h1 class="text-2xl font-bold">Messages</h1>
+<button class="p-2 rounded-full hover:bg-neutral-light/50 dark:hover:bg-neutral-dark/80">
+<span class="material-symbols-outlined">search</span>
+</button>
+</div>
+<div class="mt-4 overflow-x-auto">
+<div class="flex space-x-2">
+<button class="px-4 py-2 text-sm font-semibold text-white bg-primary rounded-full whitespace-nowrap">All</button>
+<button class="px-4 py-2 text-sm font-medium text-text-muted-light dark:text-text-muted-dark bg-neutral-light dark:bg-neutral-dark rounded-full whitespace-nowrap">Active</button>
+<button class="px-4 py-2 text-sm font-medium text-text-muted-light dark:text-text-muted-dark bg-neutral-light dark:bg-neutral-dark rounded-full whitespace-nowrap">Unread</button>
+<button class="px-4 py-2 text-sm font-medium text-text-muted-light dark:text-text-muted-dark bg-neutral-light dark:bg-neutral-dark rounded-full whitespace-nowrap">Archived</button>
+</div>
+</div>
+</header>
+<main class="flex-1 px-4 py-2">
+<div class="flex flex-col space-y-2">
+<div class="flex items-center p-3 rounded-lg bg-neutral-light dark:bg-neutral-dark cursor-pointer">
+<div class="relative">
+<img alt="Profile photo of Elena Rodriguez" class="w-12 h-12 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOH7RzCcaQNcytvLIugUXrFCP52dXWNWreH4FeX4-7OlSJ5dSiMNdOg6reNCxaJZFxC3wSN5UnkKitBRv0lk3K0DB7rGUlMhSeyI9x9O_FkZfb-bAT-UOb960YVNokFhxXV98ZSwFZbJLBU8r0_5JbjHsAf5dDhf48-P2CIK-7q7yIRNtD2i05DZ2GSHntCgfnFUxIlYpMmQtoQcntg9UFqdzi_JGTMuMRKffvCclglEb5uu-sEENtep3OJa_UpbbvV0qgbW1vPso"/>
+<span class="absolute bottom-0 right-0 block h-3 w-3 rounded-full bg-green-500 border-2 border-neutral-light dark:border-neutral-dark"></span>
+</div>
+<div class="flex-1 ml-4">
+<div class="flex items-center justify-between">
+<h3 class="text-base font-bold">Elena Rodriguez</h3>
+<p class="text-xs text-text-muted-light dark:text-text-muted-dark">10:42 AM</p>
+</div>
+<div class="flex items-center justify-between mt-1">
+<p class="text-sm text-text-muted-light dark:text-text-muted-dark truncate max-w-[150px] @[20rem]:max-w-xs">Perfect, I'll get started on the initial sketches.</p>
+<span class="flex items-center justify-center w-5 h-5 text-xs font-bold text-white bg-primary rounded-full">2</span>
+</div>
+</div>
+</div>
+<div class="flex items-center p-3 rounded-lg hover:bg-neutral-light dark:hover:bg-neutral-dark cursor-pointer">
+<img alt="Profile photo of Marcus Chen" class="w-12 h-12 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDAYGf4DMfJ6FM1UsR2IvJjgQc3zBckF1YEJofufCVtQ3ackVBmQq-CftxoAGmW33XPZE5u6_4My9U_iCPtjUrvn_dDkspVkPj2zZvblvGw3suBerwMVMz-wJP2PFzKJQfml3XpeaIQPC-z59chZwNxDtd_mDi3rQD_emvTnxLVuzsrIdItW0s7NXd58Uh6yfPf5aT38OISMAPt9byXLVgXIrqmrmvKtygRzHZy_E8j-oNjPBMHOhPRq-wdtr_lrCnU9qpY4I8qQsk"/>
+<div class="flex-1 ml-4">
+<div class="flex items-center justify-between">
+<h3 class="text-base font-semibold">Marcus Chen</h3>
+<p class="text-xs text-text-muted-light dark:text-text-muted-dark">Yesterday</p>
+</div>
+<p class="text-sm text-text-muted-light dark:text-text-muted-dark truncate max-w-[200px] @[20rem]:max-w-xs mt-1">Sure, I've attached the brand guidelines.</p>
+</div>
+</div>
+<div class="flex items-center p-3 rounded-lg hover:bg-neutral-light dark:hover:bg-neutral-dark cursor-pointer">
+<div class="relative">
+<img alt="Profile photo of Anya Petrova" class="w-12 h-12 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKVS2fwu21hRb3DMViEbtIT2TSkT-nJ4mwCUzDXTcYonIjTXf0-Qz8940O9f4tVuxs9o5kKlppNG6t6hUYM5_HeEsujKFDbPZsvW16NvQTXE-25d72Fj7-9Su5dXtxa2s_giV0cdbnfSbt9wKi6ybDVmx__hEP7R-g94X8o8yGkSZhyhRF3TWtOSSU46gekEBDAILBXvFbhzSPOzxhImjbeLzlHRB7tHjxyBarzhYM_xYCj9JMHTRfhj0VNDQ9LyML48NAS9qBIKI"/>
+<span class="absolute bottom-0 right-0 block h-3 w-3 rounded-full bg-green-500 border-2 border-neutral-light dark:border-neutral-dark"></span>
+</div>
+<div class="flex-1 ml-4">
+<div class="flex items-center justify-between">
+<h3 class="text-base font-semibold">Anya Petrova</h3>
+<p class="text-xs text-text-muted-light dark:text-text-muted-dark">3d ago</p>
+</div>
+<p class="text-sm text-text-muted-light dark:text-text-muted-dark truncate max-w-[200px] @[20rem]:max-w-xs mt-1">Can you send over the final invoice?</p>
+</div>
+</div>
+<div class="flex items-center p-3 rounded-lg hover:bg-neutral-light dark:hover:bg-neutral-dark cursor-pointer">
+<img alt="Profile photo of David Lee" class="w-12 h-12 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRFC-GALI_WaR1ETW2mz_j_YoaBHthSmrwHmTQTmlXfrhkT6skgoSJEnlCt4cbjdlkUT-Ez7May3CXQt_hCKkJRa83oDno0B-SalorBt6CY44gbAtE50iDfi2EO3fnHLAfzgUqp0H3wCSncXgJFY9j-V297p6DB-9rhO9Xl_XQP3MyGb404upKn9Xo3eH_26TEX7FJht0gQ6Fo1nYNo4qtWPrQNDLuo6zenqNhBdWSkxcwEC_z-XUKyJGN86kP0pjCuUAwEt34NLE"/>
+<div class="flex-1 ml-4">
+<div class="flex items-center justify-between">
+<h3 class="text-base font-semibold">David Lee</h3>
+<p class="text-xs text-text-muted-light dark:text-text-muted-dark">Mar 21</p>
+</div>
+<p class="text-sm text-text-muted-light dark:text-text-muted-dark truncate max-w-[200px] @[20rem]:max-w-xs mt-1">Great work on the project!</p>
+</div>
+</div>
+<div class="flex items-center p-3 rounded-lg hover:bg-neutral-light dark:hover:bg-neutral-dark cursor-pointer">
+<img alt="Profile photo of Sarah Jenkins" class="w-12 h-12 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAnZU6vD3mNWK9pw89dOCJ8igcPYgvO_9Iii3DUb8f1aNym24yIjh9gzcRgtgiUNDMKqbEc6hcgdMilIm0vGJ-5XU6Ld9kV-00iAg4jmXJipgGO_wwjq70wixWs2DmPo8eJ3Cgq6yMuCx1QxJnMBuOgopD4usy25n-DnOG1wU-E77ZJ6f_dFcCeWRlYvyRx2xzXbVmMNqI9ysiFtLGkpZIWPjtq7DIBheXB0c7_urZM7npI6NfvpHISByRmYM3qcGjS-IHOjg9rOIA"/>
+<div class="flex-1 ml-4">
+<div class="flex items-center justify-between">
+<h3 class="text-base font-semibold">Sarah Jenkins</h3>
+<p class="text-xs text-text-muted-light dark:text-text-muted-dark">Mar 15</p>
+</div>
+<p class="text-sm text-text-muted-light dark:text-text-muted-dark truncate max-w-[200px] @[20rem]:max-w-xs mt-1">Let's schedule a call for tomorrow.</p>
+</div>
+</div>
+</div>
+</main>
+<div class="fixed bottom-6 right-6">
+<button class="flex items-center justify-center w-14 h-14 rounded-full bg-gradient-primary text-white shadow-lg shadow-primary/40 hover:opacity-90 transition-opacity">
+<span class="material-symbols-outlined" style="font-size: 28px;">add</span>
+</button>
+</div>
+</div>
+
+</body></html>

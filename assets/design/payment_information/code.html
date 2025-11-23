@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Freelancer Marketplace Payment Info</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#4A90E2",
+              secondary: "#50E3C2",
+              "background-light": "#F9FAFB",
+              "background-dark": "#101c22",
+              "neutral-light": "#F2F2F2",
+              "neutral-dark": "#1a2a33",
+            },
+            fontFamily: {
+              display: ["Inter", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.75rem",
+              lg: "1rem",
+              xl: "1.5rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+<style>
+      .bg-gradient-primary {
+        background-image: linear-gradient(to right, #4a90e2, #50e3c2);
+      }
+      .switch {
+        position: relative;
+        display: inline-block;
+        width: 40px;
+        height: 24px;
+      }
+      .switch input {
+        opacity: 0;
+        width: 0;
+        height: 0;
+      }
+      .slider {
+        position: absolute;
+        cursor: pointer;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background-color: #ccc;
+        transition: 0.4s;
+        border-radius: 34px;
+      }
+      .slider:before {
+        position: absolute;
+        content: "";
+        height: 16px;
+        width: 16px;
+        left: 4px;
+        bottom: 4px;
+        background-color: white;
+        transition: 0.4s;
+        border-radius: 50%;
+      }
+      input:checked + .slider {
+        background-color: #4a90e2;
+      }
+      input:checked + .slider:before {
+        transform: translateX(16px);
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<header class="sticky top-0 z-10 flex h-16 w-full items-center justify-between bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm px-4">
+<button class="p-2">
+<span class="material-symbols-outlined">arrow_back_ios_new</span>
+</button>
+<h1 class="text-lg font-bold">Payment Information</h1>
+<button class="p-2">
+<span class="material-symbols-outlined">more_horiz</span>
+</button>
+</header>
+<main class="flex-grow px-4 py-6">
+<h2 class="text-xl font-semibold mb-4">Payment Methods</h2>
+<div class="space-y-4">
+<div class="bg-white dark:bg-neutral-dark p-4 rounded-xl shadow-sm border border-gray-200 dark:border-neutral-dark/50">
+<div class="flex items-center justify-between">
+<div class="flex items-center">
+<img alt="Credit Card" class="h-8 w-8 mr-4" src="https://lh3.googleusercontent.com/aida-public/AB6AXuArZCgIgDpjQj4Tpb0DgxbWHNmXQIPF7dxIhwJdwYFrG4WFoFG1O7cuxP27b5wmoTQVfVPZj079tY-rihTTm9EbjC6r5HHRlUIFbTxUGPCqEXgxR7R0L8Ovn_ih3Gb7LZNDPOUr7VyJLV3Q4EuhO1wOGWPFsjr99CEJ-cBIWbWcmPWdz-FZ50XWwxWTc3KhUVo8MtOT14GbtP6Md1WG7rdYHgaO73f_Uh8kUKWfFOj5gQGIyDkmpBcITefa965-n0Url-NXqMb-EUE"/>
+<div>
+<p class="font-semibold">Credit/Debit Card</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">**** **** **** 1234</p>
+</div>
+</div>
+<label class="switch">
+<input checked="" name="default_payment" type="radio"/>
+<span class="slider"></span>
+</label>
+</div>
+<div class="flex items-center justify-between mt-3 text-sm">
+<span class="text-primary font-medium">Default</span>
+<a class="text-gray-500 dark:text-gray-400 hover:text-red-500" href="#">Remove</a>
+</div>
+</div>
+<div class="bg-white dark:bg-neutral-dark p-4 rounded-xl shadow-sm border border-gray-200 dark:border-neutral-dark/50">
+<div class="flex items-center justify-between">
+<div class="flex items-center">
+<img alt="PayPal" class="h-8 w-8 mr-4" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBltGZYd5vE49vbCfjE5krOjOWXtxsyzwyf21w76rtG8aK7NtVuZnDnSSgVvi3sDzCygA_0uiHDLUGFOI1gfQDOEwO7fVoAKuA_g_cqRXVnnvNVjU3kUO6Na3WypDJIww0Mnf1x9odDcHU8DGyj2pFLizW_K6GY5RhGoEYs0WJHIDlAs2pnSvQGwlqWnUPORVzzl8inchR7QYxh1Qxhaf9vGcndOOBGdgJqFkM0SR5RFB_oFnckawCgL25IbKpe2XQBau5AVRomi18"/>
+<div>
+<p class="font-semibold">PayPal</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">john.doe@email.com</p>
+</div>
+</div>
+<label class="switch">
+<input name="default_payment" type="radio"/>
+<span class="slider"></span>
+</label>
+</div>
+<div class="flex items-center justify-between mt-3 text-sm">
+<a class="text-primary font-medium" href="#">Set as Default</a>
+<a class="text-gray-500 dark:text-gray-400 hover:text-red-500" href="#">Remove</a>
+</div>
+</div>
+<div class="bg-white dark:bg-neutral-dark p-4 rounded-xl shadow-sm border border-gray-200 dark:border-neutral-dark/50">
+<div class="flex items-center justify-between">
+<div class="flex items-center">
+<div class="w-8 h-8 mr-4 bg-gradient-primary rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-lg">account_balance_wallet</span>
+</div>
+<div>
+<p class="font-semibold">Wallet</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Balance: $500.00</p>
+</div>
+</div>
+<label class="switch">
+<input name="default_payment" type="radio"/>
+<span class="slider"></span>
+</label>
+</div>
+<div class="flex items-center justify-between mt-3 text-sm">
+<a class="text-primary font-medium" href="#">Set as Default</a>
+<a class="text-gray-500 dark:text-gray-400 hover:text-red-500" href="#">Remove</a>
+</div>
+</div>
+</div>
+<button class="mt-6 flex w-full items-center justify-center rounded-xl border-2 border-dashed border-primary/50 bg-primary/5 dark:bg-primary/10 py-4 text-primary transition-colors hover:bg-primary/10 dark:hover:bg-primary/20">
+<span class="material-symbols-outlined mr-2">add</span>
+<span class="font-semibold">Add New Payment Method</span>
+</button>
+<div class="mt-8">
+<h2 class="text-xl font-semibold mb-4">Transaction History</h2>
+<div class="space-y-3">
+<div class="bg-white dark:bg-neutral-dark p-4 rounded-xl shadow-sm border border-gray-200 dark:border-neutral-dark/50 flex items-center justify-between">
+<div class="flex items-center">
+<div class="w-10 h-10 rounded-full bg-secondary/20 dark:bg-secondary/30 flex items-center justify-center mr-4">
+<span class="material-symbols-outlined text-secondary">arrow_upward</span>
+</div>
+<div>
+<p class="font-semibold">Logo Design</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">To: Sarah K.</p>
+</div>
+</div>
+<div>
+<p class="font-semibold text-red-500">-$250.00</p>
+<p class="text-sm text-gray-500 dark:text-gray-400 text-right">Oct 28</p>
+</div>
+</div>
+<div class="bg-white dark:bg-neutral-dark p-4 rounded-xl shadow-sm border border-gray-200 dark:border-neutral-dark/50 flex items-center justify-between">
+<div class="flex items-center">
+<div class="w-10 h-10 rounded-full bg-primary/20 dark:bg-primary/30 flex items-center justify-center mr-4">
+<span class="material-symbols-outlined text-primary">arrow_downward</span>
+</div>
+<div>
+<p class="font-semibold">Wallet Top-up</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">From: Credit Card</p>
+</div>
+</div>
+<div>
+<p class="font-semibold text-green-500">+$500.00</p>
+<p class="text-sm text-gray-500 dark:text-gray-400 text-right">Oct 25</p>
+</div>
+</div>
+<div class="bg-white dark:bg-neutral-dark p-4 rounded-xl shadow-sm border border-gray-200 dark:border-neutral-dark/50 flex items-center justify-between">
+<div class="flex items-center">
+<div class="w-10 h-10 rounded-full bg-secondary/20 dark:bg-secondary/30 flex items-center justify-center mr-4">
+<span class="material-symbols-outlined text-secondary">arrow_upward</span>
+</div>
+<div>
+<p class="font-semibold">App Development</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">To: Michael B.</p>
+</div>
+</div>
+<div>
+<p class="font-semibold text-red-500">-$1,200.00</p>
+<p class="text-sm text-gray-500 dark:text-gray-400 text-right">Oct 22</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

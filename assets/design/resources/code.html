@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Design System Overview</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#4A90E2",
+            "secondary": "#50E3C2",
+            "background-light": "#F7F8FA",
+            "background-dark": "#101c22",
+            "neutral-light": "#FFFFFF",
+            "neutral-dark": "#1a2a33",
+            "text-light": "#111827",
+            "text-dark": "#F2F2F2",
+            "text-muted-light": "#6B7280",
+            "text-muted-dark": "#9CA3AF"
+          },
+          fontFamily: {
+            "display": ["Inter", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.75rem",
+            "lg": "1rem",
+            "xl": "1.5rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    .bg-gradient-primary {
+      background-image: linear-gradient(to right, #4A90E2, #50E3C2);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-text-light dark:text-text-dark">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
+<header class="sticky top-0 z-10 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm p-4">
+<div class="flex items-center justify-between">
+<h1 class="text-2xl font-bold">Design System Overview</h1>
+</div>
+</header>
+<main class="flex-1 p-4 space-y-8">
+<section>
+<h2 class="text-xl font-bold mb-4">Icons</h2>
+<div class="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-6 gap-4 text-center">
+<div class="flex flex-col items-center p-2 rounded-lg bg-neutral-light dark:bg-neutral-dark">
+<span class="material-symbols-outlined text-3xl">home</span>
+<span class="text-xs mt-1 text-text-muted-light dark:text-text-muted-dark">home</span>
+</div>
+<div class="flex flex-col items-center p-2 rounded-lg bg-neutral-light dark:bg-neutral-dark">
+<span class="material-symbols-outlined text-3xl">chat_bubble</span>
+<span class="text-xs mt-1 text-text-muted-light dark:text-text-muted-dark">chat_bubble</span>
+</div>
+<div class="flex flex-col items-center p-2 rounded-lg bg-neutral-light dark:bg-neutral-dark">
+<span class="material-symbols-outlined text-3xl">search</span>
+<span class="text-xs mt-1 text-text-muted-light dark:text-text-muted-dark">search</span>
+</div>
+<div class="flex flex-col items-center p-2 rounded-lg bg-neutral-light dark:bg-neutral-dark">
+<span class="material-symbols-outlined text-3xl">person</span>
+<span class="text-xs mt-1 text-text-muted-light dark:text-text-muted-dark">person</span>
+</div>
+<div class="flex flex-col items-center p-2 rounded-lg bg-neutral-light dark:bg-neutral-dark">
+<span class="material-symbols-outlined text-3xl">settings</span>
+<span class="text-xs mt-1 text-text-muted-light dark:text-text-muted-dark">settings</span>
+</div>
+<div class="flex flex-col items-center p-2 rounded-lg bg-neutral-light dark:bg-neutral-dark">
+<span class="material-symbols-outlined text-3xl">notifications</span>
+<span class="text-xs mt-1 text-text-muted-light dark:text-text-muted-dark">notifications</span>
+</div>
+<div class="flex flex-col items-center p-2 rounded-lg bg-neutral-light dark:bg-neutral-dark">
+<span class="material-symbols-outlined text-3xl">add</span>
+<span class="text-xs mt-1 text-text-muted-light dark:text-text-muted-dark">add</span>
+</div>
+<div class="flex flex-col items-center p-2 rounded-lg bg-neutral-light dark:bg-neutral-dark">
+<span class="material-symbols-outlined text-3xl">edit</span>
+<span class="text-xs mt-1 text-text-muted-light dark:text-text-muted-dark">edit</span>
+</div>
+<div class="flex flex-col items-center p-2 rounded-lg bg-neutral-light dark:bg-neutral-dark">
+<span class="material-symbols-outlined text-3xl">more_vert</span>
+<span class="text-xs mt-1 text-text-muted-light dark:text-text-muted-dark">more_vert</span>
+</div>
+</div>
+</section>
+<section>
+<h2 class="text-xl font-bold mb-4">Color Palette</h2>
+<div class="grid grid-cols-2 sm:grid-cols-3 gap-4">
+<div class="rounded-lg overflow-hidden">
+<div class="h-20 bg-primary"></div>
+<div class="p-3 bg-neutral-light dark:bg-neutral-dark">
+<p class="font-semibold">Primary</p>
+<p class="text-sm text-text-muted-light dark:text-text-muted-dark">#4A90E2</p>
+</div>
+</div>
+<div class="rounded-lg overflow-hidden">
+<div class="h-20 bg-secondary"></div>
+<div class="p-3 bg-neutral-light dark:bg-neutral-dark">
+<p class="font-semibold">Secondary</p>
+<p class="text-sm text-text-muted-light dark:text-text-muted-dark">#50E3C2</p>
+</div>
+</div>
+<div class="rounded-lg overflow-hidden">
+<div class="h-20 bg-background-light border dark:border-neutral-dark"></div>
+<div class="p-3 bg-neutral-light dark:bg-neutral-dark">
+<p class="font-semibold">Background Light</p>
+<p class="text-sm text-text-muted-light dark:text-text-muted-dark">#F7F8FA</p>
+</div>
+</div>
+<div class="rounded-lg overflow-hidden">
+<div class="h-20 bg-neutral-light border dark:border-neutral-dark"></div>
+<div class="p-3 bg-neutral-light dark:bg-neutral-dark">
+<p class="font-semibold">Neutral Light</p>
+<p class="text-sm text-text-muted-light dark:text-text-muted-dark">#FFFFFF</p>
+</div>
+</div>
+<div class="rounded-lg overflow-hidden">
+<div class="h-20 bg-background-dark"></div>
+<div class="p-3 bg-neutral-light dark:bg-neutral-dark">
+<p class="font-semibold">Background Dark</p>
+<p class="text-sm text-text-muted-light dark:text-text-muted-dark">#101c22</p>
+</div>
+</div>
+<div class="rounded-lg overflow-hidden">
+<div class="h-20 bg-neutral-dark"></div>
+<div class="p-3 bg-neutral-light dark:bg-neutral-dark">
+<p class="font-semibold">Neutral Dark</p>
+<p class="text-sm text-text-muted-light dark:text-text-muted-dark">#1a2a33</p>
+</div>
+</div>
+</div>
+</section>
+<section>
+<h2 class="text-xl font-bold mb-4">Typography</h2>
+<div class="space-y-6 p-4 bg-neutral-light dark:bg-neutral-dark rounded-lg">
+<div>
+<p class="text-xs text-text-muted-light dark:text-text-muted-dark">H1 / Inter Bold / 30px</p>
+<h1 class="text-3xl font-bold leading-tight">Heading 1</h1>
+</div>
+<div>
+<p class="text-xs text-text-muted-light dark:text-text-muted-dark">H2 / Inter Bold / 24px</p>
+<h2 class="text-2xl font-bold leading-snug">Heading 2</h2>
+</div>
+<div>
+<p class="text-xs text-text-muted-light dark:text-text-muted-dark">H3 / Inter Semibold / 18px</p>
+<h3 class="text-lg font-semibold leading-normal">Heading 3</h3>
+</div>
+<div>
+<p class="text-xs text-text-muted-light dark:text-text-muted-dark">Body / Inter Regular / 16px</p>
+<p class="text-base font-normal leading-relaxed">This is a paragraph of body text. It's used for longer descriptions and content within the app. The line height is set for optimal readability on mobile devices.</p>
+</div>
+<div>
+<p class="text-xs text-text-muted-light dark:text-text-muted-dark">Body Medium / Inter Medium / 16px</p>
+<p class="text-base font-medium leading-relaxed">This is a medium weight body text, used for emphasis within paragraphs or for sub-headings.</p>
+</div>
+<div>
+<p class="text-xs text-text-muted-light dark:text-text-muted-dark">Caption / Inter Regular / 12px</p>
+<p class="text-xs font-normal leading-normal">This is a caption text style. It's used for small annotations, timestamps, or secondary information that supports the main content.</p>
+</div>
+</div>
+</section>
+</main>
+</div>
+
+</body></html>

@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Freelancer Marketplace</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#4A90E2",
+            "secondary": "#50E3C2",
+            "background-light": "#f6f7f8",
+            "background-dark": "#101c22",
+            "card-light": "#FFFFFF",
+            "card-dark": "#1a2a33",
+            "text-light": "#111618",
+            "text-dark": "#f6f7f8",
+            "text-muted-light": "#617c89",
+            "text-muted-dark": "#9cb3bf",
+            "chip-light": "#f0f3f4",
+            "chip-dark": "#2c3e4a",
+          },
+          fontFamily: {
+            "display": ["Inter", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.75rem",
+            "lg": "1rem",
+            "xl": "1.5rem",
+            "full": "9999px"
+          },
+          boxShadow: {
+            'subtle': '0 4px 12px rgba(0, 0, 0, 0.05)',
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings:
+      'FILL' 0,
+      'wght' 400,
+      'GRAD' 0,
+      'opsz' 24
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<!-- Header Section with Gradient Background -->
+<div class="relative bg-gradient-to-br from-primary/10 to-secondary/10 dark:from-primary/20 dark:to-secondary/20 pt-4 pb-6">
+<div class="flex items-center px-4 justify-between">
+<h1 class="text-text-light dark:text-text-dark text-2xl font-bold leading-tight tracking-[-0.015em] flex-1">Explore</h1>
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 w-10 bg-card-light dark:bg-card-dark text-text-light dark:text-text-dark shadow-subtle">
+<span class="material-symbols-outlined text-text-muted-light dark:text-text-muted-dark">notifications</span>
+</button>
+</div>
+</div>
+<!-- Search Bar -->
+<div class="px-4 py-3 -mt-8">
+<label class="flex flex-col min-w-40 h-14 w-full">
+<div class="flex w-full flex-1 items-stretch rounded-xl h-full bg-card-light dark:bg-card-dark shadow-subtle">
+<div class="text-text-muted-light dark:text-text-muted-dark flex items-center justify-center pl-4">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-xl text-text-light dark:text-text-dark focus:outline-0 focus:ring-0 border-none bg-transparent focus:border-none h-full placeholder:text-text-muted-light dark:placeholder:text-text-muted-dark px-2 text-base font-normal leading-normal" placeholder="Search freelancers or skills..." value=""/>
+</div>
+</label>
+</div>
+<!-- Category Chips -->
+<div class="flex gap-3 p-3 px-4 overflow-x-auto whitespace-nowrap">
+<div class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary pl-4 pr-4 cursor-pointer">
+<p class="text-white text-sm font-medium leading-normal">Design</p>
+</div>
+<div class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-chip-light dark:bg-chip-dark pl-4 pr-4 cursor-pointer">
+<p class="text-text-light dark:text-text-dark text-sm font-medium leading-normal">Dev</p>
+</div>
+<div class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-chip-light dark:bg-chip-dark pl-4 pr-4 cursor-pointer">
+<p class="text-text-light dark:text-text-dark text-sm font-medium leading-normal">Marketing</p>
+</div>
+<div class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-chip-light dark:bg-chip-dark pl-4 pr-4 cursor-pointer">
+<p class="text-text-light dark:text-text-dark text-sm font-medium leading-normal">Editing</p>
+</div>
+<div class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-chip-light dark:bg-chip-dark pl-4 pr-4 cursor-pointer">
+<p class="text-text-light dark:text-text-dark text-sm font-medium leading-normal">Writing</p>
+</div>
+</div>
+<!-- Section Header -->
+<h2 class="text-text-light dark:text-text-dark text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5">Featured Freelancers</h2>
+<!-- Freelancer Cards -->
+<div class="flex flex-col gap-4 px-4 pb-24">
+<div class="flex items-center gap-4 rounded-xl bg-card-light dark:bg-card-dark p-4 shadow-subtle">
+<div class="w-16 h-16 bg-center bg-no-repeat bg-cover rounded-full shrink-0" data-alt="Profile picture of Jane Doe" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB1Gos4wAu_sJVZiAiAEjoRI8HiajgMLuP9xrCQu9jtYd49WpGNhhOZOGDk1mJ6fX7fyIcKLWnMHlxQYk0iM033YlzCTqmzrQTVL5engjO1lFTsMMZ6UJLFa9QZhlBO2H5hCfEB-wLDHohk_VI98UsKapf4wce1Kquzkv6xDMDCZ3hl_CeB-WtlMojtKbe9t_So38TKXjuxy7j56WrLxoGQd6U49P07v61eeu7bPqkeYWhTIxAwyN5oPjl7qIlVg6g0nhX1UP6e9tU");'></div>
+<div class="flex flex-col gap-1 flex-1">
+<p class="text-text-light dark:text-text-dark text-base font-bold leading-tight">Jane Doe</p>
+<p class="text-text-muted-light dark:text-text-muted-dark text-sm font-normal leading-normal">UI/UX Designer, Prototyping</p>
+<div class="flex items-center gap-2 mt-1">
+<span class="material-symbols-outlined text-yellow-500" style="font-variation-settings: 'FILL' 1;">star</span>
+<p class="text-text-muted-light dark:text-text-muted-dark text-sm font-normal">4.9 (120)</p>
+</div>
+</div>
+<div class="flex flex-col items-end gap-2">
+<p class="text-primary text-base font-bold leading-tight">$75/hr</p>
+</div>
+</div>
+<div class="flex items-center gap-4 rounded-xl bg-card-light dark:bg-card-dark p-4 shadow-subtle">
+<div class="w-16 h-16 bg-center bg-no-repeat bg-cover rounded-full shrink-0" data-alt="Profile picture of John Smith" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAYv1hNLTaej8oIrB2zMZTUbKyb2bW1ToTfypIJfkrjmtyIlYrGc2GTRaKG40CTdzjSpjzq89Vr9z2mETZ4LYeu86TTbRCcgnGW1Z5Gc-KO89yqPVC7rgOtDXMVJgH1yBxAkmqLWmm0Qif7dm0GTllViNJHeKI_hJFoBlRht7spI_yM7wc8SfrZbBqrQmIB_FhS2-iDJe_68jPxq4WqdCwZCvqxT1h-PIYrE3gEinRwkylQgx5tw4ACSzV7BJEjQ9zgMZLSgiyyOC8");'></div>
+<div class="flex flex-col gap-1 flex-1">
+<p class="text-text-light dark:text-text-dark text-base font-bold leading-tight">John Smith</p>
+<p class="text-text-muted-light dark:text-text-muted-dark text-sm font-normal leading-normal">Frontend Developer, React</p>
+<div class="flex items-center gap-2 mt-1">
+<span class="material-symbols-outlined text-yellow-500" style="font-variation-settings: 'FILL' 1;">star</span>
+<p class="text-text-muted-light dark:text-text-muted-dark text-sm font-normal">5.0 (88)</p>
+</div>
+</div>
+<div class="flex flex-col items-end gap-2">
+<p class="text-primary text-base font-bold leading-tight">$90/hr</p>
+</div>
+</div>
+<div class="flex items-center gap-4 rounded-xl bg-card-light dark:bg-card-dark p-4 shadow-subtle">
+<div class="w-16 h-16 bg-center bg-no-repeat bg-cover rounded-full shrink-0" data-alt="Profile picture of Emily White" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBKsMru1di-wTVTFjaELGzUCMj2FgeFRg5OR6-Z1bzjdnibNWbKregtxYT1EIlWwNjZFUwGrASduAL762Nlj2rozN4-9oWlWhKuBighRegIm91BrUEkprWOsZrvIVgtZ0D4EyOhIz-QY7HAWhJLn9JGZJAZMRhi32D8TJd7nKaP8F0q2rHahVBIrG7Wg0Eb8EJuPhmzKYz0rQ-yWZTpgVMcPlyWm4KD80MLxfNbG5kLAyDt4UVQHHXK1cnD5-jCbGcgV_8qljwAe90");'></div>
+<div class="flex flex-col gap-1 flex-1">
+<p class="text-text-light dark:text-text-dark text-base font-bold leading-tight">Emily White</p>
+<p class="text-text-muted-light dark:text-text-muted-dark text-sm font-normal leading-normal">Marketing Strategist, SEO</p>
+<div class="flex items-center gap-2 mt-1">
+<span class="material-symbols-outlined text-yellow-500" style="font-variation-settings: 'FILL' 1;">star</span>
+<p class="text-text-muted-light dark:text-text-muted-dark text-sm font-normal">4.8 (214)</p>
+</div>
+</div>
+<div class="flex flex-col items-end gap-2">
+<p class="text-primary text-base font-bold leading-tight">$60/hr</p>
+</div>
+</div>
+<div class="flex items-center gap-4 rounded-xl bg-card-light dark:bg-card-dark p-4 shadow-subtle">
+<div class="w-16 h-16 bg-center bg-no-repeat bg-cover rounded-full shrink-0" data-alt="Profile picture of Michael Brown" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCIKbDqpeLlbzQasRIrDbxV7d2lzHFPibbK4FrIUx1IOoLa3yth_4WKqkfWV2kXnNu-KZmr5ZVk-D_aP3QffShQbof-TExc_9hRhKn-K7BAYCRiOXQ1Cwn6ozqQclK60AYL8fx6pPHS9_B1gdGt3s_nU2Op19BiZDVCpf5N4ABxzwmdzPlh4F59hYAmse5LJnRXWlZPVNtDWlyIA-lXG0ET4_mXiPNydR_HacBpz4nspqL8XfdH8Hq1PBxc0I2bttxiUxWRCvm_3nU");'></div>
+<div class="flex flex-col gap-1 flex-1">
+<p class="text-text-light dark:text-text-dark text-base font-bold leading-tight">Michael Brown</p>
+<p class="text-text-muted-light dark:text-text-muted-dark text-sm font-normal leading-normal">Video Editor, After Effects</p>
+<div class="flex items-center gap-2 mt-1">
+<span class="material-symbols-outlined text-yellow-500" style="font-variation-settings: 'FILL' 1;">star</span>
+<p class="text-text-muted-light dark:text-text-muted-dark text-sm font-normal">4.9 (95)</p>
+</div>
+</div>
+<div class="flex flex-col items-end gap-2">
+<p class="text-primary text-base font-bold leading-tight">$55/hr</p>
+</div>
+</div>
+</div>
+<!-- Floating Action Button -->
+<div class="fixed bottom-6 right-6">
+<button class="flex items-center justify-center w-14 h-14 rounded-full bg-primary text-white shadow-lg">
+<span class="material-symbols-outlined text-3xl">filter_list</span>
+</button>
+</div>
+</div>
+</body></html>

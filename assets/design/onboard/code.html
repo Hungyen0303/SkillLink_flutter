@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Onboarding Slides</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#007BFF",
+            "secondary": "#20C997",
+            "background-light": "#F8F9FA",
+            "background-dark": "#101c22",
+            "text-light": "#111618",
+            "text-dark": "#f8f9fa",
+          },
+          fontFamily: {
+            "display": ["Inter", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.5rem",
+            "lg": "1rem",
+            "xl": "1.5rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings:
+      'FILL' 0,
+      'wght' 400,
+      'GRAD' 0,
+      'opsz' 24
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-text-light dark:text-text-dark">
+<div class="relative flex min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="flex items-center bg-transparent p-4 pb-2 justify-between">
+<div></div>
+<div class="flex w-auto items-center justify-end">
+<p class="text-[#617c89] text-base font-bold leading-normal tracking-[0.015em] shrink-0">Skip</p>
+</div>
+</div>
+<div class="flex-grow flex flex-col items-center justify-center text-center px-4">
+<div class="w-full max-w-sm aspect-square flex items-center justify-center">
+<div class="w-48 h-48 bg-primary/10 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-8xl">search</span>
+</div>
+</div>
+<h1 class="text-text-light dark:text-text-dark tracking-light text-[32px] font-bold leading-tight pt-10 pb-3">Find Top Freelancers Instantly</h1>
+<p class="text-text-light dark:text-text-dark text-base font-normal leading-normal pb-3 pt-1">
+        Discover skilled professionals for any project, from design to development, in just a few taps.
+      </p>
+</div>
+<div class="flex w-full flex-col items-center gap-6 p-6">
+<div class="flex w-full flex-row items-center justify-center gap-3 py-5">
+<div class="h-2.5 w-6 rounded-full bg-primary"></div>
+<div class="h-2.5 w-2.5 rounded-full bg-gray-300 dark:bg-gray-600"></div>
+<div class="h-2.5 w-2.5 rounded-full bg-gray-300 dark:bg-gray-600"></div>
+</div>
+<button class="flex h-14 w-full items-center justify-center gap-2 rounded-full bg-primary px-6 text-base font-bold text-white shadow-lg shadow-primary/30">
+<span>Next</span>
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+</body></html>

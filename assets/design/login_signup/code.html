@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Freelancer Marketplace Login</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#4A90E2",
+            "secondary": "#50E3C2",
+            "background-light": "#FFFFFF",
+            "background-dark": "#101c22",
+            "neutral-light": "#F2F2F2",
+            "neutral-dark": "#1a2a33"
+          },
+          fontFamily: {
+            "display": ["Inter", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.5rem",
+            "lg": "1rem",
+            "xl": "1.5rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    .bg-gradient-primary {
+      background-image: linear-gradient(to right, #4A90E2, #50E3C2);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col items-center group/design-root overflow-x-hidden p-4">
+<div class="flex flex-col items-center justify-center pt-16 pb-8">
+<svg class="text-primary" fill="none" height="48" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="48" xmlns="http://www.w3.org/2000/svg"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"></path><path d="M5 3v4"></path><path d="M19 17v4"></path><path d="M3 5h4"></path><path d="M17 19h4"></path></svg>
+<h1 class="text-neutral-900 dark:text-white tracking-light text-[32px] font-bold leading-tight pt-3 pb-1">Find your next gig</h1>
+</div>
+<div class="w-full max-w-md">
+<div class="flex px-4 py-3">
+<div class="flex h-12 flex-1 items-center justify-center rounded-xl bg-neutral-light dark:bg-neutral-dark p-1">
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-lg px-2 has-[:checked]:bg-white has-[:checked]:dark:bg-background-dark has-[:checked]:shadow-md has-[:checked]:text-primary text-neutral-500 dark:text-neutral-400 text-base font-medium leading-normal">
+<span class="truncate">Login</span>
+<input checked="" class="invisible w-0" name="auth-toggle" type="radio" value="Login"/>
+</label>
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-lg px-2 has-[:checked]:bg-white has-[:checked]:dark:bg-background-dark has-[:checked]:shadow-md has-[:checked]:text-primary text-neutral-500 dark:text-neutral-400 text-base font-medium leading-normal">
+<span class="truncate">Sign Up</span>
+<input class="invisible w-0" name="auth-toggle" type="radio" value="Sign Up"/>
+</label>
+</div>
+</div>
+<div class="flex max-w-[480px] flex-wrap items-end gap-4 px-4 py-3">
+<label class="flex flex-col min-w-40 flex-1">
+<p class="text-neutral-800 dark:text-neutral-200 text-base font-medium leading-normal pb-2">Email</p>
+<div class="flex w-full flex-1 items-stretch rounded-xl">
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-xl text-neutral-800 dark:text-neutral-200 focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-neutral-light dark:border-neutral-dark bg-neutral-light dark:bg-neutral-dark h-14 placeholder:text-neutral-400 dark:placeholder:text-neutral-500 p-4 text-base font-normal leading-normal" placeholder="Enter your email" value=""/>
+</div>
+</label>
+</div>
+<div class="flex max-w-[480px] flex-wrap items-end gap-4 px-4 py-3">
+<label class="flex flex-col min-w-40 flex-1">
+<p class="text-neutral-800 dark:text-neutral-200 text-base font-medium leading-normal pb-2">Password</p>
+<div class="flex w-full flex-1 items-stretch rounded-xl">
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-l-xl text-neutral-800 dark:text-neutral-200 focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-neutral-light dark:border-neutral-dark bg-neutral-light dark:bg-neutral-dark h-14 placeholder:text-neutral-400 dark:placeholder:text-neutral-500 p-4 rounded-r-none pr-2 text-base font-normal leading-normal" placeholder="Enter your password" type="password" value=""/>
+<div class="text-neutral-400 dark:text-neutral-500 flex border border-l-0 border-neutral-light dark:border-neutral-dark bg-neutral-light dark:bg-neutral-dark items-center justify-center pr-4 rounded-r-xl">
+<span class="material-symbols-outlined" style="font-size: 24px;">visibility</span>
+</div>
+</div>
+</label>
+</div>
+<div class="px-4 py-2 text-right">
+<a class="text-sm font-medium text-primary hover:underline" href="#">Forgot Password?</a>
+</div>
+<div class="flex px-4 py-3 mt-4 gap-4">
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-14 px-5 flex-1 bg-gradient-primary text-white text-base font-bold leading-normal tracking-[0.015em] shadow-lg shadow-primary/30 hover:opacity-90 transition-opacity">
+<span class="truncate">Login</span>
+</button>
+<button class="flex h-14 w-14 cursor-pointer items-center justify-center overflow-hidden rounded-xl border border-neutral-light dark:border-neutral-dark bg-white dark:bg-neutral-dark text-primary shadow-sm hover:bg-neutral-light/50 dark:hover:bg-neutral-dark/80 transition-colors">
+<span class="material-symbols-outlined text-3xl">fingerprint</span>
+</button>
+</div>
+<div class="flex items-center px-4 py-4">
+<hr class="flex-grow border-t border-neutral-light dark:border-neutral-dark"/>
+<span class="px-3 text-sm text-neutral-400 dark:text-neutral-500">OR</span>
+<hr class="flex-grow border-t border-neutral-light dark:border-neutral-dark"/>
+</div>
+<div class="flex flex-col space-y-4 px-4 py-3">
+<button class="flex items-center justify-center w-full h-14 px-5 rounded-xl border border-neutral-light dark:border-neutral-dark bg-white dark:bg-neutral-dark text-neutral-800 dark:text-neutral-200 font-medium hover:bg-neutral-light/50 dark:hover:bg-neutral-dark/80 transition-colors">
+<img alt="Google logo" class="w-6 h-6 mr-3" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOH7RzCcaQNcytvLIugUXrFCP52dXWNWreH4FeX4-7OlSJ5dSiMNdOg6reNCxaJZFxC3wSN5UnkKitBRv0lk3K0DB7rGUlMhSeyI9x9O_FkZfb-bAT-UOb960YVNokFhxXV98ZSwFZbJLBU8r0_5JbjHsAf5dDhf48-P2CIK-7q7yIRNtD2i05DZ2GSHntCgfnFUxIlYpMmQtoQcntg9UFqdzi_JGTMuMRKffvCclglEb5uu-sEENtep3OJa_UpbbvV0qgbW1vPso"/>
+          Continue with Google
+        </button>
+<button class="flex items-center justify-center w-full h-14 px-5 rounded-xl border border-neutral-light dark:border-neutral-dark bg-white dark:bg-neutral-dark text-neutral-800 dark:text-neutral-200 font-medium hover:bg-neutral-light/50 dark:hover:bg-neutral-dark/80 transition-colors">
+<img alt="Apple logo" class="w-6 h-6 mr-3 dark:invert" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDAYGf4DMfJ6FM1UsR2IvJjgQc3zBckF1YEJofufCVtQ3ackVBmQq-CftxoAGmW33XPZE5u6_4My9U_iCPtjUrvn_dDkspVkPj2zZvblvGw3suBerwMVMz-wJP2PFzKJQfml3XpeaIQPC-z59chZwNxDtd_mDi3rQD_emvTnxLVuzsrIdItW0s7NXd58Uh6yfPf5aT38OISMAPt9byXLVgXIrqmrmvKtygRzHZy_E8j-oNjPBMHOhPRq-wdtr_lrCnU9qpY4I8qQsk"/>
+          Continue with Apple
+        </button>
+</div>
+<div class="text-center text-sm text-neutral-400 dark:text-neutral-500 px-4 py-6">
+<p>Don't have an account? <a class="font-medium text-primary hover:underline" href="#">Sign up</a></p>
+</div>
+<div class="text-center text-xs text-neutral-400 dark:text-neutral-500 px-4 py-4">
+<p>By continuing, you agree to our <a class="underline" href="#">Terms of Service</a> and <a class="underline" href="#">Privacy Policy</a>.</p>
+</div>
+</div>
+</div>
+</body></html>

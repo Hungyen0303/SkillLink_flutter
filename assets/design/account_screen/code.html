@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Account Settings</title>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings:
+      'FILL' 0,
+      'wght' 400,
+      'GRAD' 0,
+      'opsz' 24
+    }
+  </style>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#13a4ec",
+            "background-light": "#f6f7f8",
+            "background-dark": "#101c22",
+          },
+          fontFamily: {
+            "display": ["Inter"]
+          },
+          borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="flex items-center bg-white dark:bg-background-dark p-4 pb-2 justify-between">
+<div class="text-[#111618] dark:text-white flex size-12 shrink-0 items-center">
+<span class="material-symbols-outlined !text-2xl">arrow_back</span>
+</div>
+<h2 class="text-[#111618] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">My Account</h2>
+<div class="flex w-12 items-center justify-end">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-12 bg-transparent text-[#111618] dark:text-white gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0">
+<span class="material-symbols-outlined !text-2xl">settings</span>
+</button>
+</div>
+</div>
+<div class="flex p-4 @container bg-white dark:bg-background-dark">
+<div class="flex w-full flex-col gap-4 @[520px]:flex-row @[520px]:justify-between @[520px]:items-center">
+<div class="flex gap-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full min-h-24 w-24" data-alt="John Smith's profile picture" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD0ayBVGHZmZP4a1GNVc1vnXN-xEKygbHc60ZHvh1mwoBi0PMwSEcsQmCdiFzCFGsjvll9J8IiHURtF4PM_qgQJ04XYpKxuMlYhSmVewUDQqRkZGEQQVg3a6vzNufhPCEujlKUrBKjBhE4Rm-gi7XkIQoT38Z4jom0BFjlHB5kemO3CR9QTUjdSnOYXeRMLx81YE84dYG-TeEmdGXpMiVuQcE5eX2zmB9qlSkjE5z0nCE6mM9W1B36CrzRL1JZSEolhOfhY1Sx9YTY");'></div>
+<div class="flex flex-col justify-center">
+<p class="text-[#111618] dark:text-white text-[22px] font-bold leading-tight tracking-[-0.015em]">Jane Doe</p>
+<p class="text-[#617c89] dark:text-gray-400 text-base font-normal leading-normal">Senior Product Designer</p>
+</div>
+</div>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] w-full max-w-[480px] @[480px]:w-auto">
+<span class="truncate">Edit Profile</span>
+</button>
+</div>
+</div>
+<div class="p-4 space-y-6">
+<div class="bg-white dark:bg-zinc-800 rounded-xl shadow-sm">
+<h3 class="text-[#111618] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] px-4 pb-2 pt-4">Personal &amp; Activity</h3>
+<div class="flex items-center gap-4 px-4 min-h-14 justify-between">
+<div class="flex items-center gap-4">
+<div class="text-primary flex items-center justify-center rounded-lg bg-primary/20 dark:bg-primary/30 shrink-0 size-10">
+<span class="material-symbols-outlined">shopping_cart</span>
+</div>
+<p class="text-[#111618] dark:text-gray-200 text-base font-normal leading-normal flex-1 truncate">My Orders</p>
+</div>
+<div class="shrink-0">
+<div class="text-[#111618] dark:text-gray-400 flex size-7 items-center justify-center">
+<span class="material-symbols-outlined">chevron_right</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-4 px-4 min-h-14 justify-between">
+<div class="flex items-center gap-4">
+<div class="text-primary flex items-center justify-center rounded-lg bg-primary/20 dark:bg-primary/30 shrink-0 size-10">
+<span class="material-symbols-outlined">credit_card</span>
+</div>
+<p class="text-[#111618] dark:text-gray-200 text-base font-normal leading-normal flex-1 truncate">My Payment Methods</p>
+</div>
+<div class="shrink-0">
+<div class="text-[#111618] dark:text-gray-400 flex size-7 items-center justify-center">
+<span class="material-symbols-outlined">chevron_right</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-4 px-4 min-h-14 justify-between">
+<div class="flex items-center gap-4">
+<div class="text-primary flex items-center justify-center rounded-lg bg-primary/20 dark:bg-primary/30 shrink-0 size-10">
+<span class="material-symbols-outlined">policy</span>
+</div>
+<p class="text-[#111618] dark:text-gray-200 text-base font-normal leading-normal flex-1 truncate">Policy &amp; Terms</p>
+</div>
+<div class="shrink-0">
+<div class="text-[#111618] dark:text-gray-400 flex size-7 items-center justify-center">
+<span class="material-symbols-outlined">chevron_right</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-4 px-4 min-h-14 justify-between">
+<div class="flex items-center gap-4">
+<div class="text-primary flex items-center justify-center rounded-lg bg-primary/20 dark:bg-primary/30 shrink-0 size-10">
+<span class="material-symbols-outlined">notifications</span>
+</div>
+<p class="text-[#111618] dark:text-gray-200 text-base font-normal leading-normal flex-1 truncate">Notifications Settings</p>
+</div>
+<div class="shrink-0">
+<div class="text-[#111618] dark:text-gray-400 flex size-7 items-center justify-center">
+<span class="material-symbols-outlined">chevron_right</span>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-white dark:bg-zinc-800 rounded-xl shadow-sm">
+<h3 class="text-[#111618] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] px-4 pb-2 pt-4">Help &amp; Support</h3>
+<div class="flex items-center gap-4 px-4 min-h-14 justify-between">
+<div class="flex items-center gap-4">
+<div class="text-primary flex items-center justify-center rounded-lg bg-primary/20 dark:bg-primary/30 shrink-0 size-10">
+<span class="material-symbols-outlined">help_center</span>
+</div>
+<p class="text-[#111618] dark:text-gray-200 text-base font-normal leading-normal flex-1 truncate">Help Center / FAQ</p>
+</div>
+<div class="shrink-0">
+<div class="text-[#111618] dark:text-gray-400 flex size-7 items-center justify-center">
+<span class="material-symbols-outlined">chevron_right</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-4 px-4 min-h-14 justify-between">
+<div class="flex items-center gap-4">
+<div class="text-primary flex items-center justify-center rounded-lg bg-primary/20 dark:bg-primary/30 shrink-0 size-10">
+<span class="material-symbols-outlined">support_agent</span>
+</div>
+<p class="text-[#111618] dark:text-gray-200 text-base font-normal leading-normal flex-1 truncate">Contact Support</p>
+</div>
+<div class="shrink-0">
+<div class="text-[#111618] dark:text-gray-400 flex size-7 items-center justify-center">
+<span class="material-symbols-outlined">chevron_right</span>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-white dark:bg-zinc-800 rounded-xl shadow-sm">
+<h3 class="text-[#111618] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] px-4 pb-2 pt-4">App Settings</h3>
+<div class="flex items-center gap-4 px-4 min-h-14 justify-between">
+<div class="flex items-center gap-4">
+<div class="text-primary flex items-center justify-center rounded-lg bg-primary/20 dark:bg-primary/30 shrink-0 size-10">
+<span class="material-symbols-outlined">language</span>
+</div>
+<p class="text-[#111618] dark:text-gray-200 text-base font-normal leading-normal flex-1 truncate">Language</p>
+</div>
+<div class="flex items-center gap-2 shrink-0">
+<span class="text-gray-500 dark:text-gray-400">English</span>
+<div class="text-[#111618] dark:text-gray-400 flex size-7 items-center justify-center">
+<span class="material-symbols-outlined">chevron_right</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-4 px-4 min-h-14 justify-between">
+<div class="flex items-center gap-4">
+<div class="text-primary flex items-center justify-center rounded-lg bg-primary/20 dark:bg-primary/30 shrink-0 size-10">
+<span class="material-symbols-outlined">dark_mode</span>
+</div>
+<p class="text-[#111618] dark:text-gray-200 text-base font-normal leading-normal flex-1 truncate">Dark / Light Mode</p>
+</div>
+<div class="shrink-0">
+<label class="relative inline-flex items-center cursor-pointer">
+<input class="sr-only peer" type="checkbox" value=""/>
+<div class="w-11 h-6 bg-gray-200 peer-focus:outline-none rounded-full peer dark:bg-gray-700 peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all dark:border-gray-600 peer-checked:bg-primary"></div>
+</label>
+</div>
+</div>
+<div class="flex items-center gap-4 px-4 min-h-14 justify-between">
+<div class="flex items-center gap-4">
+<div class="text-primary flex items-center justify-center rounded-lg bg-primary/20 dark:bg-primary/30 shrink-0 size-10">
+<span class="material-symbols-outlined">info</span>
+</div>
+<p class="text-[#111618] dark:text-gray-200 text-base font-normal leading-normal flex-1 truncate">App Version</p>
+</div>
+<div class="shrink-0">
+<p class="text-gray-500 dark:text-gray-400 text-base font-normal leading-normal">1.2.3</p>
+</div>
+</div>
+</div>
+<div class="pt-6 pb-2">
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-12 px-4 bg-transparent text-red-500 border border-red-500 text-base font-bold leading-normal w-full max-w-md mx-auto">
+<span class="truncate">Log Out</span>
+</button>
+</div>
+<div class="text-center pb-4">
+<p class="text-gray-500 dark:text-gray-400 text-xs">© 2025 FreelancerHub. All rights reserved.</p>
+</div>
+</div>
+</div>
+</body></html>

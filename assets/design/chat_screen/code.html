@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Chat Screen</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#4A90E2",
+            "accent": "#50E3C2",
+            "background-light": "#FFFFFF",
+            "background-dark": "#101c22",
+            "neutral": "#F0F2F5",
+            "text-primary": "#4A4A4A",
+          },
+          fontFamily: {
+            "display": ["Inter", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.5rem",
+            "lg": "1rem",
+            "xl": "1.5rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-[100dvh] w-full flex-col group/design-root overflow-hidden">
+<!-- Header -->
+<div class="flex items-center p-4 bg-gradient-to-b from-primary/10 to-transparent dark:from-primary/20 dark:to-transparent shadow-sm">
+<button class="flex items-center justify-center p-2">
+<span class="material-symbols-outlined text-text-primary dark:text-white">arrow_back</span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 ml-2" data-alt="John Doe's avatar" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD5sic2voCVkJjTNuymWpZfzVWd-I4kR_8oeClEsaJHITfK1qCN2YGePDrWg8Q0PHyyTQYR9cUzN9ZMtfT4-K9pVTxBRxjnZf8loQXfisQsXU5rNVK8rCM8zByDGZYLCDa5fSJuKlhMhAPMNSLBdEEdMsZ4eZciI5BzKr6ciEO0YsezJXpxnKXo35RyHektA3c9DW-WjvtDLoJXVTRmRa_IDkR-CFfeFxX06VkdrUV0VyX2L_4j6g8uufWlFOZNaEvfdzSSrrPi0yg");'></div>
+<div class="ml-3 flex-1">
+<h2 class="text-text-primary dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">John Doe</h2>
+<div class="flex items-center gap-1.5">
+<div class="size-2 rounded-full bg-accent"></div>
+<p class="text-accent text-sm font-medium">Online</p>
+</div>
+</div>
+<button class="flex items-center justify-center p-2">
+<span class="material-symbols-outlined text-text-primary dark:text-white">more_vert</span>
+</button>
+</div>
+<!-- Chat Area -->
+<div class="flex-1 overflow-y-auto p-4 space-y-6">
+<!-- Client Message -->
+<div class="flex items-end gap-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-10 shrink-0" data-alt="Jane Doe's avatar" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBZH-1ayEocOepR0r7bcSiQNOeE0DIDVBiy7dE_v5Hcq8TGQ3fgyNjs393MCx3G_dZrFR_wrrgyLx1Eg2F2gr0DTV4i6GsmcInh48i5RtTZRKhuKUL2HSz4U97Jzdbb8fO6wK-QZlwc7sxTvmqSvLvUSH4u0qAJKfekuDB4ny_2ogQFxVDZypreWpDm0f-tRUn_JoLwL99_AWswrIFqVHH26ZyOlP1QSjNtwAew8x7siuRedmwUcAdK-9YYKk0664xIMr-jMxKvxWE");'></div>
+<div class="flex flex-1 flex-col gap-1 items-start">
+<div class="flex items-baseline gap-2">
+<p class="text-text-primary/70 dark:text-white/70 text-sm font-medium">Jane Doe</p>
+<p class="text-text-primary/50 dark:text-white/50 text-xs">10:00 AM</p>
+</div>
+<p class="text-base font-normal leading-normal flex max-w-xs rounded-xl rounded-bl-none px-4 py-3 bg-neutral dark:bg-background-dark text-text-primary dark:text-white">
+            Hi John, I've reviewed the project details and I'm excited to get started.
+          </p>
+</div>
+</div>
+<!-- Freelancer Message -->
+<div class="flex items-end gap-3 justify-end">
+<div class="flex flex-1 flex-col gap-1 items-end">
+<div class="flex items-baseline gap-2">
+<p class="text-text-primary/70 dark:text-white/70 text-sm font-medium">John Doe</p>
+<p class="text-text-primary/50 dark:text-white/50 text-xs">10:02 AM</p>
+</div>
+<p class="text-base font-normal leading-normal flex max-w-xs rounded-xl rounded-br-none px-4 py-3 bg-primary text-white">
+            Great to hear, Jane! I've attached the initial design brief for your review.
+          </p>
+<div class="bg-center bg-no-repeat aspect-video bg-cover rounded-xl w-full max-w-xs mt-2" data-alt="Image of a design brief document" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDiMRlJw51fR20_jUwLiOh8G0was2FLdUfyjKXSMUL1MT8sLARfUj3JXg1Qull2WIktym83WzdEWGBLt6lvuEWLdrcv1m2e0V_aPFAzAjPgdrTwm1x34FQ88KuxF5mxceTiOe6VIkR_wMhFawY5N2kzO6HwhwJvglSxcYbDhAhviaRWIpNJt6GOToCX41r7SCqAPkhGib4waS1a9wU_aHYng_P6iNM8IjXj-U2w4okS0ZQpZ8qUgGPPrF3rLB1pKofi9TuAjKK4tJw");'></div>
+<div class="flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-primary dark:text-accent !text-base">done_all</span>
+</div>
+</div>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-10 shrink-0" data-alt="John Doe's avatar" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBe_hs6Qc4isC6S4nbPrkzzdTIDYeaHORxHQKXuS87eBuUP8IJ8_UFT9PjqnVBSrUv8bm9SJTidMRbA0M-deN6OELPqcnSyw-w93QBFP3m4gw70KjjFfhBRr40La1PwiotPPuT-ySf0tsupEYmNotKGIS-X05WULFFKthAg2rGIzhkPWD5mLrguB_n6ZisGA_kPMgxNdIr2TX1ncaTM3I5ZNMS81yNyltckJU9oW2Rsr0PV0bhaxmaIfDPOtIymfVRnIVe5xCpOvdI");'></div>
+</div>
+<!-- Client Message -->
+<div class="flex items-end gap-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-10 shrink-0" data-alt="Jane Doe's avatar" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCUNk1m4YDc7oUwTJVvNUyeiNUA4BiAtjnojxnZs70v9RP6_tr9O2xzUPwmkefSRNbFfFxBn3MSwpdQWLSPKwMuFmZB0Zpssx6SCSr3nXEOQprY4B4l7gdViutVgJOgknL-jYlzQdUt_hjqsQgZZato0_Z7qMYAl_8B3HbX4KkwPzXQFaNJyZfJBB2Hxj7Vhm72Bpg5SICKxgAYtlIZgvcgafcUjkCH_o3eaYrlMjcxh8VwjKxMQL_PFcUweeGlFu75QDsZ12euLoM");'></div>
+<div class="flex flex-1 flex-col gap-1 items-start">
+<div class="flex items-baseline gap-2">
+<p class="text-text-primary/70 dark:text-white/70 text-sm font-medium">Jane Doe</p>
+<p class="text-text-primary/50 dark:text-white/50 text-xs">10:05 AM</p>
+</div>
+<p class="text-base font-normal leading-normal flex max-w-xs rounded-xl rounded-bl-none px-4 py-3 bg-neutral dark:bg-background-dark text-text-primary dark:text-white">
+            Perfect, I'll take a look and get back to you with my thoughts shortly.
+          </p>
+</div>
+</div>
+</div>
+<!-- Input Area -->
+<div class="flex items-center px-4 py-3 gap-3 bg-background-light dark:bg-background-dark border-t border-neutral dark:border-white/10">
+<label class="flex flex-col min-w-40 h-12 flex-1">
+<div class="flex w-full flex-1 items-stretch rounded-full h-full bg-neutral dark:bg-background-dark">
+<button class="flex items-center justify-center pl-4 pr-2">
+<span class="material-symbols-outlined text-text-primary/70 dark:text-white/70">attachment</span>
+</button>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden text-text-primary dark:text-white focus:outline-0 focus:ring-0 border-none bg-transparent h-full placeholder:text-text-primary/50 dark:placeholder:text-white/50 px-2 text-base font-normal leading-normal" placeholder="Type a message..." value=""/>
+<button class="flex items-center justify-center px-4">
+<span class="material-symbols-outlined text-primary dark:text-accent">send</span>
+</button>
+</div>
+</label>
+</div>
+</div>
+</body></html>

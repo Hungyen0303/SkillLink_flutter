@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Freelancer Profile</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#4A90E2",
+            "secondary": "#50E3C2",
+            "background-light": "#FFFFFF",
+            "background-dark": "#101c22",
+            "text-light": "#333333",
+            "text-secondary-light": "#888888",
+            "text-dark": "#FFFFFF",
+            "text-secondary-dark": "#a0aec0"
+          },
+          fontFamily: {
+            "display": ["Inter"]
+          },
+          borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden pb-24">
+<div class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10">
+<div class="flex size-12 shrink-0 items-center justify-center">
+<span class="material-symbols-outlined text-text-light dark:text-text-dark">arrow_back</span>
+</div>
+<div class="flex items-center gap-2">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-12 bg-transparent text-text-light dark:text-text-dark gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0">
+<span class="material-symbols-outlined">favorite_border</span>
+</button>
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-12 bg-transparent text-text-light dark:text-text-dark gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0">
+<span class="material-symbols-outlined">more_horiz</span>
+</button>
+</div>
+</div>
+<div class="flex p-4 @container">
+<div class="flex w-full flex-col gap-4 items-center">
+<div class="flex gap-4 flex-col items-center">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full min-h-32 w-32" data-alt="A professional headshot of the freelancer" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAjcB2y1fH92VcaCPgMd3DMIsOPRMw8B0kf4RuFXfHhLlQi0SRUzep3VVCJqWdkFJNxMHUDUnRG2NUHgbvR1t6kEEYwYNLMpeofOXhuXOmTWDMHz7c2dNFBHC5BQjdgGzybDplHGmVhIV_CDMeB57QrGtuDhh2nqTNHmA2nioL2_zRXg3Np3IQNWJpksNz2RbTLrL4YHMJgY0U5RpGP6cUvcSOZYDdd9EpGq9HAVKhyM9RQaVv60DamfLdftmtavQk0bZCVKgXR18I");'></div>
+<div class="flex flex-col items-center justify-center">
+<p class="text-text-light dark:text-text-dark text-[22px] font-bold leading-tight tracking-[-0.015em] text-center">Alex Doe</p>
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-base font-normal leading-normal text-center">UI/UX Designer</p>
+<div class="flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-yellow-400" style="font-variation-settings: 'FILL' 1;">star</span>
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-base font-normal leading-normal text-center">4.9 (120 Reviews)</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<h2 class="text-text-light dark:text-text-dark text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5">About Me</h2>
+<p class="text-text-light dark:text-text-dark text-base font-normal leading-normal pb-3 pt-1 px-4">
+      A brief bio of the freelancer, highlighting their experience and skills. I am a passionate UI/UX designer with over 5 years of experience in creating beautiful and user-friendly interfaces for mobile and web applications. I specialize in Flutter, UI/UX, and SEO.
+    </p>
+<h2 class="text-text-light dark:text-text-dark text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5">Skills</h2>
+<div class="flex flex-wrap gap-2 px-4">
+<span class="inline-flex items-center rounded-lg bg-primary/20 px-3 py-1.5 text-sm font-medium text-primary dark:text-white dark:bg-primary/30">Flutter</span>
+<span class="inline-flex items-center rounded-lg bg-primary/20 px-3 py-1.5 text-sm font-medium text-primary dark:text-white dark:bg-primary/30">UI/UX</span>
+<span class="inline-flex items-center rounded-lg bg-primary/20 px-3 py-1.5 text-sm font-medium text-primary dark:text-white dark:bg-primary/30">SEO</span>
+<span class="inline-flex items-center rounded-lg bg-primary/20 px-3 py-1.5 text-sm font-medium text-primary dark:text-white dark:bg-primary/30">Web Design</span>
+<span class="inline-flex items-center rounded-lg bg-primary/20 px-3 py-1.5 text-sm font-medium text-primary dark:text-white dark:bg-primary/30">Mobile Apps</span>
+</div>
+<h2 class="text-text-light dark:text-text-dark text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5">Portfolio</h2>
+<div class="grid grid-cols-2 gap-4 px-4">
+<div class="aspect-square w-full rounded-lg bg-cover bg-center" data-alt="Portfolio item 1" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDmIdzFHFWt8eDy-t_hLLD1OIq3jc_GYH7OZ7koFTrq312YovkOUnmVCvFjwhd404JqfarVAS-Y-scXDOahHmNjz1M_i2CyIGfAukLaH3lLbEO7TgXhhGZKkzbwRLlf3LdeMPAvJPzrDGlXpJdDo6_jmRXBXF6sX_4WvQMxW5wtnCXdqTdc3KgtEn6H9OhI6FGCXv8MMEpb90wLEWQuza2S3d31bPRnzPgaWjGHPb5MjCgUcePHD0LW5yMH_fmxVF7s7yAZmWUtzmA')"></div>
+<div class="aspect-square w-full rounded-lg bg-cover bg-center" data-alt="Portfolio item 2" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCYt_OVESY7q8qOlqspbkpT5G3xPp7EPDS1yDAVxLfuYhzLQr0DcZNMlKbph3JJEjK-Q2HoWCBNUQUL_-khYgBpOXmLG_TRfj2Wec3UfukiKjspinZp4UBpWsm33xc_CB7VLAAklAzJzeQBx2dcvLZdiniFqAL1qQjUkcGevcKvlBppFex6QmCcJoreLN0G3FfVsiefsEUGU7e6Sqp2igCovRN3Bsz3lwywo2QOXzgwlDVVl4HrT7S4hnzATSSmFS08VzsGywXXRJE')"></div>
+<div class="aspect-square w-full rounded-lg bg-cover bg-center" data-alt="Portfolio item 3" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCSLSaOv8NnuoNwsvU_Ul2ezp_36073ogCxcwYCy69wxWI7now5OTkYczlIg3zuef2iggMtPqZaZzaUOigO79LluYMnuDhc0NX0xXmveoQB-bUqxDo3k19fVJP9IgYU_HjKBR6erfAf7K3FkaV-SAJG1MhkuJ_jauWJp4pi9A6Et7IqNEx5DHzOjDYCajp0G1YNvThAmc3NhCpiOPpL5WYj-xl0BrpqbJHewHvxveOJcmF9u0R8rB5MkW-zp9yXwlemFOvbRKhFsi0')"></div>
+<div class="aspect-square w-full rounded-lg bg-cover bg-center" data-alt="Portfolio item 4" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBIYNjhb9Luijia1pCgakzBaA9UvOvJy-m_skiha2sMZGXhNBrhCCrv7ArWDmVhn7V2WiHYpKv5PSX-_TQ886kom1MfQpQQcMn51Cbu87XchFvmwY9y5kU7bJAuFWqMbFVsDPCTFChV1FCUFrqJG2RyDKKI6RjiPF4GoKJ8HA6LA8-LnUgO7c8Qj9o-AZ3ELmQnH16TfpjEsmM5OqOFkhzY1cj2R054nLmyl9pkKGAELxd0Aa6-9SXDqpwz451HiARZDpQ8apUM4Z0')"></div>
+</div>
+<div class="fixed bottom-0 left-0 right-0 bg-background-light dark:bg-background-dark p-4 border-t border-gray-200 dark:border-gray-700">
+<div class="flex gap-4">
+<button class="flex-1 flex items-center justify-center rounded-lg h-12 bg-primary/20 text-primary dark:bg-primary/30 dark:text-white font-bold">Chat</button>
+<button class="flex-1 flex items-center justify-center rounded-lg h-12 bg-gradient-to-r from-primary to-secondary text-white font-bold">Hire Now</button>
+</div>
+</div>
+</div>
+</body></html>
